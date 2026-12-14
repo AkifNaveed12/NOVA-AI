@@ -664,6 +664,16 @@ NOVA features an on-screen overlay HUD utilizing `pywebview`, presenting a sci-f
 # 🤝 Contributors & Contributions
 
 ## 👨‍💻 Muhammad Akif Naveed (Lead Developer)
+
+
+Linkedin:
+https://www.linkedin.com/in/akif-naveed-malik30
+Github:
+https://github.com/AkifNaveed12
+Portfolio:
+https://portfolio-muhammad-akif-naveed.vercel.app/
+
+
 BS Software Engineering, COMSATS University Islamabad — Wah Campus
 
 *Designed and implemented the core foundations of NOVA AI, including the multi-threaded wake-word engine, NLP intent routing, pywebview cinematic HUD, and modular local execution pipelines.*
